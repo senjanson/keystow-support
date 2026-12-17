@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Keystow Privacy Policy</title>
+<style>
+:root {
+  color-scheme: light dark;
+  --bg: #ffffff;
+  --fg: #1d1d1f;
+  --muted: #6e6e73;
+  --accent: #0a66d8;
+  --card: #f5f5f7;
+  --border: #d2d2d7;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #000000;
+    --fg: #f5f5f7;
+    --muted: #a1a1a6;
+    --accent: #4da3ff;
+    --card: #1c1c1e;
+    --border: #3a3a3c;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+}
+main { max-width: 760px; margin: 0 auto; padding: 24px 20px 48px; }
+header.top { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px; border-bottom: 1px solid var(--border); padding-bottom: 12px; margin-bottom: 24px; }
+header.top .brand { font-weight: 700; font-size: 20px; color: var(--fg); text-decoration: none; }
+nav.lang a { margin-left: 12px; }
+nav.lang a:first-child { margin-left: 0; }
+h1 { font-size: 28px; line-height: 1.25; margin: 0 0 8px; }
+h2 { font-size: 21px; line-height: 1.3; margin: 32px 0 8px; }
+h3 { font-size: 18px; margin: 24px 0 6px; }
+p, ul, ol { margin: 0 0 14px; }
+ul, ol { padding-left: 22px; }
+li { margin-bottom: 6px; }
+a { color: var(--accent); text-decoration: none; }
+a:hover, a:focus { text-decoration: underline; }
+.muted { color: var(--muted); font-size: 15px; }
+.card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 16px 18px; margin: 16px 0; }
+.links { list-style: none; padding: 0; }
+.links li { margin-bottom: 10px; }
+code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.92em; background: var(--card); border: 1px solid var(--border); border-radius: 4px; padding: 0 4px; word-break: break-all; }
+footer { margin-top: 40px; padding-top: 12px; border-top: 1px solid var(--border); color: var(--muted); font-size: 14px; }
+@media (max-width: 480px) {
+  body { font-size: 16px; }
+  main { padding: 16px 16px 40px; }
+  h1 { font-size: 24px; }
+  h2 { font-size: 19px; }
+}
+</style>
+</head>
+<body>
+<main>
+<header class="top">
+  <a class="brand" href="index.html">Keystow</a>
+  <nav class="lang"><a href="privacy.html">English</a><a href="privacy-zh.html" lang="zh-Hans">简体中文</a></nav>
+</header>
+
+<h1>Privacy Policy</h1>
+<p class="muted">Effective date: December 17, 2026</p>
+
+<p>Keystow is a password manager for iPhone, made by an individual developer. This policy explains what happens to your information when you use the app.</p>
+
+<div class="card">
+  <p><strong>In short:</strong> Keystow does not collect any data. There is no account and no server. The app contains no analytics, advertising, or crash reporting SDKs and does not track you. Everything you save stays on your iPhone, encrypted, unless you choose to export a backup.</p>
+</div>
+
+<h2>1. Data we collect</h2>
+<p>None. The developer does not receive, store, or have access to your passwords, vault contents, master password, usage data, device identifiers, or any other personal information. Keystow does not send data to the developer or to any third party, and does not need an internet connection to work.</p>
+
+<h2>2. Data stored on your device</h2>
+<ul>
+  <li><strong>Your vault.</strong> Logins, bank cards, notes and other items are stored in a local database on your iPhone. The whole database is encrypted with SQLCipher, and item fields are additionally encrypted with AES-256-GCM. Encryption keys are derived from your master password using PBKDF2-HMAC-SHA256 (600,000 iterations) and HKDF.</li>
+  <li><strong>Your master password.</strong> It is never saved and never uploaded. Because no one else has it, a forgotten master password cannot be recovered and the vault cannot be decrypted without it.</li>
+  <li><strong>Face ID (optional).</strong> If you turn on Face ID unlock, a key is stored in the iOS Keychain and is available on this device only. Face ID itself is handled by iOS; Keystow never receives your face data.</li>
+</ul>
+
+<h2>3. Camera</h2>
+<p>The camera is used only when you scan a QR code to add a two-factor authentication (TOTP) code. The code is recognized on your device using Apple's Vision framework. Camera images are not uploaded.</p>
+
+<h2>4. AutoFill</h2>
+<p>If you enable Keystow in iOS Settings &gt; General &gt; AutoFill &amp; Passwords, Keystow gives the website domain and username of your login items (never the password) to the iOS AutoFill credential store so iOS can show suggestions above the keyboard. This information stays on your iPhone. It is cleared when you turn off Keystow AutoFill in iOS Settings or delete the item. Passwords are only filled after you unlock Keystow.</p>
+
+<h2>5. Backups</h2>
+<p>You can export an encrypted backup file, or have Keystow write backups automatically, to a folder you choose, for example a folder in "On My iPhone" or in iCloud Drive. The backup file is encrypted. Storage and syncing of that folder are handled by iOS; if you choose an iCloud Drive folder, the file is stored by Apple under your iCloud account and Apple's terms. The developer never receives your backups.</p>
+<p>After you choose a folder, iOS may ask whether to allow the app to use wireless data. This prompt comes from iOS when the app accesses that folder. Keystow only writes the backup file to the folder you chose.</p>
+
+<h2>6. Sharing with third parties</h2>
+<p>Keystow does not sell, share, or transfer your data to anyone. There are no third-party analytics, advertising, or tracking services in the app.</p>
+
+<h2>7. Deleting your data</h2>
+<p>All vault data lives on your device. Deleting the app removes it from your iPhone. Backup files you exported stay in the folder you chose until you delete them.</p>
+
+<h2>8. Children</h2>
+<p>Keystow does not knowingly collect information from anyone, including children, because it does not collect information at all.</p>
+
+<h2>9. Changes to this policy</h2>
+<p>If this policy changes, the updated version will be posted on this page with a new effective date.</p>
+
+<h2>10. Contact</h2>
+<p>Questions about this policy: <a href="https://github.com/senjanson/keystow-support/issues">https://github.com/senjanson/keystow-support/issues</a></p>
+
+<footer><a href="index.html">Home</a> · <a href="support.html">Support</a></footer>
+</main>
+</body>
+</html>
