@@ -79,7 +79,7 @@ footer { margin-top: 40px; padding-top: 12px; border-top: 1px solid var(--border
   <li>点键盘上方的 Keystow 建议，或者点<strong>“密码”</strong>后选择 Keystow。</li>
   <li>用面容 ID 或主密码解锁 Keystow，然后选择要填入的登录条目。</li>
 </ol>
-<p>当登录条目的网址和当前网站匹配时，键盘上方会出现建议。为了显示这些建议，Keystow 会把登录条目的网站域名和用户名（不含密码）交给 iOS 系统，只保存在你的 iPhone 上；在系统里关闭 Keystow 自动填充或删除条目时会清除。</p>
+<p>当登录条目的网址和当前网站匹配时，键盘上方会出现建议。为了显示这些建议，Keystow 会把登录条目的网站域名和用户名（不含密码和验证码）交给 iOS 系统，只保存在你的 iPhone 上；在系统里关闭 Keystow 自动填充或删除条目时会清除。</p>
 
 <h2 id="forgot">忘记主密码怎么办？</h2>
 <p>主密码不保存、不上传，所以任何人（包括开发者）都无法找回或重置。没有主密码，密码库就无法解密。</p>
@@ -90,7 +90,8 @@ footer { margin-top: 40px; padding-top: 12px; border-top: 1px solid var(--border
 </ul>
 
 <h2 id="backup">怎么备份？</h2>
-<p>备份是加密文件，写入你自己选的文件夹，例如“我的 iPhone”或 iCloud 云盘里的文件夹。文件由 iOS 保存，开发者不会收到。</p>
+<p>备份是加密文件，可以写入你自己选的文件夹，也可以存到你自己的 iCloud 云盘或 Google Drive。开发者不会收到你的备份。</p>
+<h3>备份到文件夹</h3>
 <ol>
   <li>在 Keystow 里打开<strong>设置</strong>。</li>
   <li>点<strong>备份目录</strong>，选择一个文件夹。之后 Keystow 会自动把备份写入这个文件夹。</li>
@@ -98,12 +99,19 @@ footer { margin-top: 40px; padding-top: 12px; border-top: 1px solid var(--border
 </ol>
 <p>选好文件夹后，iOS 可能会询问是否允许本 App 使用无线数据。这是系统访问该文件夹时弹出的；备份文件只会写入你选的文件夹。</p>
 <p>建议选一个不会随 App 一起删除的文件夹（比如 iCloud 云盘里的文件夹），这样即使删除了 App，备份也还在。</p>
+<h3>备份到 iCloud 或 Google Drive（可选，默认关闭）</h3>
+<ol>
+  <li>打开<strong>设置 → 备份与同步</strong>。</li>
+  <li>打开 <strong>iCloud Drive 备份</strong>或 <strong>Google Drive 备份</strong>。</li>
+  <li>用 iCloud 时，先在系统设置里登录 iCloud 并打开 iCloud 云盘。用 Google Drive 时，在 Google 的页面上登录，并勾选云盘权限。</li>
+</ol>
+<p>备份在离开 iPhone 之前就已加密。Google 登录只用于备份和恢复，不用这项功能就不需要登录。</p>
 
 <h2 id="restore">怎么从备份恢复？</h2>
 <ol>
   <li>安装 Keystow 并设置主密码（或解锁现有的密码库）。</li>
-  <li>打开<strong>设置</strong>，点<strong>从 .pvbak 文件恢复</strong>。</li>
-  <li>选择备份文件。</li>
+  <li>打开<strong>设置</strong>，点<strong>从备份恢复</strong>。</li>
+  <li>选择一份备份：可以来自备份目录、iCloud 或 Google Drive，也可以点<strong>选择其他备份文件…</strong>。</li>
   <li>输入做这份备份时使用的主密码。</li>
   <li>选择导入方式：
     <ul>
@@ -117,7 +125,7 @@ footer { margin-top: 40px; padding-top: 12px; border-top: 1px solid var(--border
 <p>面容 ID 解锁是可选的。开启后，会有一个密钥保存在 iOS 钥匙串中，仅限本机使用。任何时候都可以改用主密码解锁。</p>
 
 <h2 id="privacy">Keystow 会收集我的数据吗？</h2>
-<p>不会。没有账号，没有服务器，App 里没有统计、广告或崩溃上报 SDK。详见<a href="privacy-zh.html">隐私政策</a>。</p>
+<p>开发者不会收集你的任何数据。不用注册账号，没有服务器，App 里没有统计、广告或崩溃上报 SDK。如果你开启 Google Drive 备份，登录由 Google 处理。详见<a href="privacy-zh.html">隐私政策</a>。</p>
 
 <h2 id="contact">联系我们</h2>
 <p>在 GitHub Issues 反馈问题或提问：<a href="https://github.com/senjanson/keystow-support/issues">https://github.com/senjanson/keystow-support/issues</a></p>
