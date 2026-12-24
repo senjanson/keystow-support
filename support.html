@@ -79,7 +79,7 @@ footer { margin-top: 40px; padding-top: 12px; border-top: 1px solid var(--border
   <li>Tap the Keystow suggestion above the keyboard, or tap <strong>Passwords</strong> and choose Keystow.</li>
   <li>Unlock Keystow with Face ID or your master password, then pick the login to fill.</li>
 </ol>
-<p>Suggestions above the keyboard appear when a login item's website matches the site you are on. To show them, Keystow gives the website domain and username (never the password) of your login items to iOS. This stays on your iPhone and is cleared when you turn off Keystow AutoFill or delete the item.</p>
+<p>Suggestions above the keyboard appear when a login item's website matches the site you are on. To show them, Keystow gives the website domain and username (never the password or verification code) of your login items to iOS. This stays on your iPhone and is cleared when you turn off Keystow AutoFill or delete the item.</p>
 
 <h2 id="forgot">I forgot my master password. What can I do?</h2>
 <p>Your master password is never stored or uploaded, so it cannot be recovered or reset by anyone, including the developer. Without it, the vault cannot be decrypted.</p>
@@ -90,7 +90,8 @@ footer { margin-top: 40px; padding-top: 12px; border-top: 1px solid var(--border
 </ul>
 
 <h2 id="backup">How do I back up my vault?</h2>
-<p>Backups are encrypted files written to a folder you choose, for example a folder in "On My iPhone" or in iCloud Drive. The files are stored by iOS; the developer never receives them.</p>
+<p>Backups are encrypted files. You can write them to a folder you choose, or save them to your own iCloud Drive or Google Drive. The developer never receives your backups.</p>
+<h3>Back up to a folder</h3>
 <ol>
   <li>In Keystow, open <strong>Settings</strong>.</li>
   <li>Tap <strong>Backup folder</strong> and choose a folder. Keystow will then write backups to it automatically.</li>
@@ -98,12 +99,19 @@ footer { margin-top: 40px; padding-top: 12px; border-top: 1px solid var(--border
 </ol>
 <p>After you choose a folder, iOS may ask whether to allow the app to use wireless data. This prompt comes from iOS when the app accesses that folder. The backup is only written to the folder you chose.</p>
 <p>Tip: choose a folder that is not deleted along with the app, such as a folder in iCloud Drive, so you still have a backup if the app is removed.</p>
+<h3>Back up to iCloud or Google Drive (optional, off by default)</h3>
+<ol>
+  <li>Open <strong>Settings &gt; Backup &amp; sync</strong>.</li>
+  <li>Turn on <strong>iCloud Drive backup</strong> or <strong>Google Drive backup</strong>.</li>
+  <li>For iCloud, first sign in to iCloud and turn on iCloud Drive in the iOS Settings app. For Google Drive, sign in on Google's page and tick the Google Drive box.</li>
+</ol>
+<p>Backups are encrypted before they leave your iPhone. Google sign-in is used only for backup and restore; you never need it otherwise.</p>
 
 <h2 id="restore">How do I restore from a backup?</h2>
 <ol>
   <li>Install Keystow and set up a master password (or unlock your existing vault).</li>
-  <li>Open <strong>Settings</strong> and tap <strong>Import from .pvbak file</strong>.</li>
-  <li>Choose your backup file.</li>
+  <li>Open <strong>Settings</strong> and tap <strong>Restore from backup</strong>.</li>
+  <li>Choose a backup from your backup folder, iCloud or Google Drive, or tap <strong>Choose another backup file…</strong>.</li>
   <li>Enter the master password that was in use when the backup was made.</li>
   <li>Choose how to import:
     <ul>
@@ -117,7 +125,7 @@ footer { margin-top: 40px; padding-top: 12px; border-top: 1px solid var(--border
 <p>Face ID unlock is optional. When it is on, a key is kept in the iOS Keychain on this iPhone only. You can still unlock with your master password at any time.</p>
 
 <h2 id="privacy">Does Keystow collect my data?</h2>
-<p>No. There is no account and no server, and the app contains no analytics, advertising, or crash reporting SDKs. See the <a href="privacy.html">Privacy Policy</a>.</p>
+<p>The developer does not collect any of your data. You don't need an account, we run no server, and the app contains no analytics, advertising, or crash reporting SDKs. If you turn on Google Drive backup, sign-in is handled by Google. See the <a href="privacy.html">Privacy Policy</a>.</p>
 
 <h2 id="contact">Contact</h2>
 <p>Report a problem or ask a question on GitHub Issues: <a href="https://github.com/senjanson/keystow-support/issues">https://github.com/senjanson/keystow-support/issues</a></p>
