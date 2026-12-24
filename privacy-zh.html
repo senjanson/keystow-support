@@ -69,16 +69,16 @@ footer { margin-top: 40px; padding-top: 12px; border-top: 1px solid var(--border
 </header>
 
 <h1>隐私政策</h1>
-<p class="muted">生效日期：2026 年 12 月 17 日</p>
+<p class="muted">生效日期：2026 年 12 月 24 日</p>
 
 <p>Keystow 是一款 iPhone 密码管理器，由个人开发者开发。本政策说明你使用本 App 时，你的信息会如何处理。</p>
 
 <div class="card">
-  <p><strong>简单来说：</strong>Keystow 不收集任何数据。没有账号，没有服务器，App 里没有统计、广告或崩溃上报 SDK，也不追踪你。你保存的内容都加密保存在你的 iPhone 上，除非你自己导出备份。</p>
+  <p><strong>简单来说：</strong>开发者不会收集你的任何数据。使用 Keystow 不需要注册账号，我们也没有服务器，App 里没有统计、广告或崩溃上报 SDK，也不追踪你。你保存的内容都加密保存在你的 iPhone 上，除非你自己导出备份或开启云备份。</p>
 </div>
 
 <h2>1. 我们收集的数据</h2>
-<p>无。开发者不会接收、保存或接触你的密码、密码库内容、主密码、使用数据、设备标识或其他任何个人信息。Keystow 不会把数据发送给开发者或任何第三方，使用时也不需要联网。</p>
+<p>开发者不会接收、保存或接触你的密码、密码库内容、主密码、使用数据、设备标识或其他任何个人信息。Keystow 不需要联网就能使用。只有在你开启 iCloud 或 Google Drive 备份，或从 Google Drive 恢复时，才会用到网络，见第 5 节。</p>
 
 <h2>2. 保存在你设备上的数据</h2>
 <ul>
@@ -91,20 +91,25 @@ footer { margin-top: 40px; padding-top: 12px; border-top: 1px solid var(--border
 <p>只有在你扫描二维码添加两步验证码（TOTP）时才会使用相机。二维码用 Apple 的 Vision 框架在本机识别，相机画面不会上传。</p>
 
 <h2>4. 自动填充</h2>
-<p>如果你在 iOS「设置 → 通用 → 自动填充与密码」中打开 Keystow，Keystow 会把登录条目的网站域名和用户名（不含密码）交给 iOS 系统的自动填充凭据库，让系统能在键盘上方显示建议。这些信息只保存在你的 iPhone 上。在系统设置里关闭 Keystow 自动填充或删除该条目时会被清除。密码只会在你解锁 Keystow 之后才填入。</p>
+<p>如果你在 iOS「设置 → 通用 → 自动填充与密码」中打开 Keystow，Keystow 会把登录条目的网站域名和用户名（不含密码和验证码）交给 iOS 系统的自动填充凭据库，让系统能在键盘上方显示建议。这些信息只保存在你的 iPhone 上。在系统设置里关闭 Keystow 自动填充或删除该条目时会被清除。密码只会在你解锁 Keystow 之后才填入。</p>
 
 <h2>5. 备份</h2>
 <p>你可以把加密备份文件导出，或让 Keystow 自动写入你自己选的文件夹，例如“我的 iPhone”或 iCloud 云盘里的文件夹。备份文件是加密的。该文件夹的存储和同步由 iOS 处理；如果你选的是 iCloud 云盘里的文件夹，文件由 Apple 按你的 iCloud 账户和 Apple 的条款保存。开发者不会收到你的备份。</p>
-<p>选好文件夹后，iOS 可能会询问是否允许本 App 使用无线数据。这是系统访问该文件夹时弹出的。Keystow 只会把备份文件写入你选的文件夹。</p>
+<p>选好文件夹后，iOS 可能会询问是否允许本 App 使用无线数据。这是系统访问该文件夹时弹出的。Keystow 只会把这份备份写入你选的文件夹。</p>
+<p><strong>iCloud 备份（可选，默认关闭）。</strong>开启后，加密的备份文件会保存到你的 iCloud 云盘里的 Keystow 文件夹，由 Apple 按你的 iCloud 账户和 Apple 的条款保存。</p>
+<p><strong>Google Drive 备份（可选，默认关闭）。</strong>开启备份或从 Google Drive 恢复时，你需要在 Google 的页面上登录并授权。Keystow 只申请访问它自己在你的云盘里创建的文件，看不到云盘里的其他内容。备份文件在离开你的 iPhone 之前已经加密，Google 和开发者都无法读取里面的内容。</p>
+<p>登录由 Google 的登录组件完成。它会把你的 Google 账号基本信息（例如姓名、邮箱）和登录凭证提供给 App，登录凭证保存在本机的 iOS 钥匙串里，只用来访问你的备份，不会发给开发者。Google 会按它的隐私政策（<a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>）处理登录过程中的信息，可能包括设备和使用信息。</p>
+<p>Keystow 使用从 Google API 获得的信息时，遵守<a href="https://developers.google.com/terms/api-services-user-data-policy">《Google API 服务用户数据政策》</a>，包括其中的“有限使用”要求。</p>
+<p>关闭 Google Drive 备份会让 App 退出你的 Google 账号。要彻底撤销授权，可以到 <a href="https://myaccount.google.com/permissions">https://myaccount.google.com/permissions</a> 移除 Keystow。</p>
 
 <h2>6. 与第三方共享</h2>
-<p>Keystow 不会出售、共享或转让你的数据。App 中没有第三方统计、广告或追踪服务。</p>
+<p>Keystow 不会出售你的数据，也没有第三方统计、广告或追踪服务。只有你自己开启云备份时，加密的备份文件才会保存到你选择的 Apple 或 Google 账户里。</p>
 
 <h2>7. 删除数据</h2>
-<p>所有密码库数据都在你的设备上。删除 App 会把这些数据从 iPhone 上移除。你导出的备份文件会留在你选的文件夹里，直到你自己删除。</p>
+<p>密码库保存在你的设备上，删除 App 会把它从 iPhone 上移除。你导出的备份，以及 iCloud 云盘和 Google Drive 里的备份会保留，直到你自己删除。</p>
 
 <h2>8. 儿童</h2>
-<p>Keystow 不收集任何人的信息，包括儿童。</p>
+<p>开发者不收集任何人的信息，包括儿童。</p>
 
 <h2>9. 政策变更</h2>
 <p>本政策如有变更，会在本页面发布新版本并更新生效日期。</p>
